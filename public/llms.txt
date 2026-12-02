@@ -1,0 +1,23 @@
+# Neev Guide (student concept site)
+
+> A plain-language guide to choosing cement for house construction in India, built by Team P as a student project on UltraTech Cement. Not the official UltraTech website. Last updated 3 December 2026.
+
+## Key facts
+- UltraTech Cement is part of the Aditya Birla Group and describes itself as the world's largest cement company outside China.
+- Capacity is above 200 million tonnes a year (Business Today, 17 April 2026).
+- UltraTech's technical-service page cites more than 1,200 civil engineers and a Mobile Concrete Testing Lab at no extra cost.
+- UltraTech's Ask The Expert and testing lab requests go through the toll-free number 1800 210 3311.
+- UltraTech says it reaches over 80% of India with more than 1.4 lakh channel partners.
+- Under BIS standards OPC 43 is at least 43 MPa, OPC 53 at least 53 MPa and PPC at least 33 MPa at 28 days.
+- IS 456 advises curing for 7 days for OPC and 10 days for blended cements such as PPC.
+
+## Pages
+- [Which cement is best for house construction?](https://ultratech-bridge-stories.lovable.app/): Which cement is best for house construction? Plain-language help on OPC vs PPC, quality checks and a free expert consultation. Student concept site.
+- [Best cement for concrete? Book a free expert consultation first](https://ultratech-bridge-stories.lovable.app/best-cement-for-concrete/): Best cement for concrete in your home? Book a free expert consultation with UltraTech before you order. Student concept site, not the official page.
+- [Best waterproofing for concrete slab: methods, products and cost](https://ultratech-bridge-stories.lovable.app/best-waterproofing-for-concrete-slab/): Best waterproofing for concrete slab: compare five methods, learn what drives cost and why no cement is waterproof by itself. Student concept guide.
+- [OPC vs PPC cement: which is better for house construction?](https://ultratech-bridge-stories.lovable.app/opc-vs-ppc-cement/): OPC vs PPC cement: compare strength, curing and finish, then learn how to compare the best cement companies in India. Student concept guide.
+- [Cement best quality: how to check grade, bag and storage](https://ultratech-bridge-stories.lovable.app/cement-best-quality/): Cement best quality starts with the BIS mark, a fresh batch date and correct storage. Learn grades, bag checks and the best cement for plaster.
+- [About Neev Guide](https://ultratech-bridge-stories.lovable.app/about/): Neev Guide is a student concept site by Team P for an end-term digital marketing project on UltraTech Cement. Not the official UltraTech website.
+
+## Full text
+- [llms-full.txt](https://ultratech-bridge-stories.lovable.app/llms-full.txt)
