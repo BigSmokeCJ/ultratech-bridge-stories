@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- Keep the UltraTech marketing page at `/` and compose its substantial page sections in a dedicated feature component, so route metadata stays with the route and presentation remains focused.
