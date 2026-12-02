@@ -13,11 +13,11 @@
 
 ## Pages
 - [Which cement is best for house construction?](https://ultratech-bridge-stories.lovable.app/): Which cement is best for house construction? Plain-language help on OPC vs PPC, quality checks and a free expert consultation. Student concept site.
-- [Best cement for concrete? Book a free expert consultation first](https://ultratech-bridge-stories.lovable.app/best-cement-for-concrete/): Best cement for concrete in your home? Book a free expert consultation with UltraTech before you order. Student concept site, not the official page.
-- [Best waterproofing for concrete slab: methods, products and cost](https://ultratech-bridge-stories.lovable.app/best-waterproofing-for-concrete-slab/): Best waterproofing for concrete slab: compare five methods, learn what drives cost and why no cement is waterproof by itself. Student concept guide.
-- [OPC vs PPC cement: which is better for house construction?](https://ultratech-bridge-stories.lovable.app/opc-vs-ppc-cement/): OPC vs PPC cement: compare strength, curing and finish, then learn how to compare the best cement companies in India. Student concept guide.
-- [Cement best quality: how to check grade, bag and storage](https://ultratech-bridge-stories.lovable.app/cement-best-quality/): Cement best quality starts with the BIS mark, a fresh batch date and correct storage. Learn grades, bag checks and the best cement for plaster.
-- [About Neev Guide](https://ultratech-bridge-stories.lovable.app/about/): Neev Guide is a student concept site by Team P for an end-term digital marketing project on UltraTech Cement. Not the official UltraTech website.
+- [Best cement for concrete? Book a free expert consultation first](https://ultratech-bridge-stories.lovable.app/best-cement-for-concrete): Best cement for concrete in your home? Book a free expert consultation with UltraTech before you order. Student concept site, not the official page.
+- [Best waterproofing for concrete slab: methods, products and cost](https://ultratech-bridge-stories.lovable.app/best-waterproofing-for-concrete-slab): Best waterproofing for concrete slab: compare five methods, learn what drives cost and why no cement is waterproof by itself. Student concept guide.
+- [OPC vs PPC cement: which is better for house construction?](https://ultratech-bridge-stories.lovable.app/opc-vs-ppc-cement): OPC vs PPC cement: compare strength, curing and finish, then learn how to compare the best cement companies in India. Student concept guide.
+- [Cement best quality: how to check grade, bag and storage](https://ultratech-bridge-stories.lovable.app/cement-best-quality): Cement best quality starts with the BIS mark, a fresh batch date and correct storage. Learn grades, bag checks and the best cement for plaster.
+- [About Neev Guide](https://ultratech-bridge-stories.lovable.app/about): Neev Guide is a student concept site by Team P for an end-term digital marketing project on UltraTech Cement. Not the official UltraTech website.
 
 ## Full text
 - [llms-full.txt](https://ultratech-bridge-stories.lovable.app/llms-full.txt)

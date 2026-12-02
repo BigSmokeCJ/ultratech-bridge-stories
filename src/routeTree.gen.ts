@@ -10,33 +10,103 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as BestCementForConcreteRouteImport } from './routes/best-cement-for-concrete'
+import { Route as BestWaterproofingForConcreteSlabRouteImport } from './routes/best-waterproofing-for-concrete-slab'
+import { Route as CementBestQualityRouteImport } from './routes/cement-best-quality'
+import { Route as OpcVsPpcCementRouteImport } from './routes/opc-vs-ppc-cement'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BestCementForConcreteRoute = BestCementForConcreteRouteImport.update({
+  id: '/best-cement-for-concrete',
+  path: '/best-cement-for-concrete',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BestWaterproofingForConcreteSlabRoute =
+  BestWaterproofingForConcreteSlabRouteImport.update({
+    id: '/best-waterproofing-for-concrete-slab',
+    path: '/best-waterproofing-for-concrete-slab',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CementBestQualityRoute = CementBestQualityRouteImport.update({
+  id: '/cement-best-quality',
+  path: '/cement-best-quality',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OpcVsPpcCementRoute = OpcVsPpcCementRouteImport.update({
+  id: '/opc-vs-ppc-cement',
+  path: '/opc-vs-ppc-cement',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/best-cement-for-concrete': typeof BestCementForConcreteRoute
+  '/best-waterproofing-for-concrete-slab': typeof BestWaterproofingForConcreteSlabRoute
+  '/cement-best-quality': typeof CementBestQualityRoute
+  '/opc-vs-ppc-cement': typeof OpcVsPpcCementRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/best-cement-for-concrete': typeof BestCementForConcreteRoute
+  '/best-waterproofing-for-concrete-slab': typeof BestWaterproofingForConcreteSlabRoute
+  '/cement-best-quality': typeof CementBestQualityRoute
+  '/opc-vs-ppc-cement': typeof OpcVsPpcCementRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/best-cement-for-concrete': typeof BestCementForConcreteRoute
+  '/best-waterproofing-for-concrete-slab': typeof BestWaterproofingForConcreteSlabRoute
+  '/cement-best-quality': typeof CementBestQualityRoute
+  '/opc-vs-ppc-cement': typeof OpcVsPpcCementRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/best-cement-for-concrete'
+    | '/best-waterproofing-for-concrete-slab'
+    | '/cement-best-quality'
+    | '/opc-vs-ppc-cement'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/best-cement-for-concrete'
+    | '/best-waterproofing-for-concrete-slab'
+    | '/cement-best-quality'
+    | '/opc-vs-ppc-cement'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/best-cement-for-concrete'
+    | '/best-waterproofing-for-concrete-slab'
+    | '/cement-best-quality'
+    | '/opc-vs-ppc-cement'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  BestCementForConcreteRoute: typeof BestCementForConcreteRoute
+  BestWaterproofingForConcreteSlabRoute: typeof BestWaterproofingForConcreteSlabRoute
+  CementBestQualityRoute: typeof CementBestQualityRoute
+  OpcVsPpcCementRoute: typeof OpcVsPpcCementRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +118,51 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/best-cement-for-concrete': {
+      id: '/best-cement-for-concrete'
+      path: '/best-cement-for-concrete'
+      fullPath: '/best-cement-for-concrete'
+      preLoaderRoute: typeof BestCementForConcreteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/best-waterproofing-for-concrete-slab': {
+      id: '/best-waterproofing-for-concrete-slab'
+      path: '/best-waterproofing-for-concrete-slab'
+      fullPath: '/best-waterproofing-for-concrete-slab'
+      preLoaderRoute: typeof BestWaterproofingForConcreteSlabRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cement-best-quality': {
+      id: '/cement-best-quality'
+      path: '/cement-best-quality'
+      fullPath: '/cement-best-quality'
+      preLoaderRoute: typeof CementBestQualityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/opc-vs-ppc-cement': {
+      id: '/opc-vs-ppc-cement'
+      path: '/opc-vs-ppc-cement'
+      fullPath: '/opc-vs-ppc-cement'
+      preLoaderRoute: typeof OpcVsPpcCementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  BestCementForConcreteRoute: BestCementForConcreteRoute,
+  BestWaterproofingForConcreteSlabRoute: BestWaterproofingForConcreteSlabRoute,
+  CementBestQualityRoute: CementBestQualityRoute,
+  OpcVsPpcCementRoute: OpcVsPpcCementRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
