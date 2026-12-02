@@ -31,4 +31,4 @@ use the editor.
 
 ## Project architecture
 
-- Keep the UltraTech marketing page at `/` and compose its substantial page sections in a dedicated feature component, so route metadata stays with the route and presentation remains focused.
+- The site is a static student-concept site (Neev Guide). `/` is served from `src/static/home.html` by `src/routes/index.tsx`; the other pages are plain `index.html` files under `public/<page>/`. Edit those HTML files directly; do not rebuild them as React components.
