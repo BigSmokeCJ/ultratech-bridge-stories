@@ -267,3 +267,12 @@ body{font-size:16.5px}
 .short{padding:18px}
 }
 @media print{.top,.strip,.cta,.mega{display:none}}
+
+/* ---------- product cards ---------- */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px;margin:28px 0 8px}
+.pcard{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:14px 14px 22px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s}
+.pcard:hover{transform:translateY(-4px);box-shadow:var(--shadow-up);border-color:#B9D2F4}
+.part{display:grid;place-items:center;height:158px;border-radius:14px;background:radial-gradient(circle at 50% 35%,#fff 0,var(--tint-2) 100%);margin-bottom:16px}
+.part svg{width:112px;height:112px;filter:drop-shadow(0 10px 12px rgba(11,37,69,.18))}
+.pcard h3{font-size:1.08rem;margin:0 8px .35em}
+.pcard p{font-size:.92rem;line-height:1.55;margin:0 8px;max-width:none}

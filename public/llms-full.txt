@@ -203,7 +203,14 @@ Short answer: UltraTech's home-builder range covers cement, ready-mix concrete a
 Its cement types listed for homes include Weather Plus, Super, Premium and Super Plus, plus the Birla Shakti range. UltraTech Building Solutions, its retail network, lists more than 4,400 locations across India. 
 UltraTech Cement 
 UltraTech describes its cement as "the first choice of engineers and professionals who value quality". Its products page lists these types of cement: 
-Weather Plus Super Premium Super Plus 
+Weather Plus 
+Listed by UltraTech as a type of cement. Described as water repellent; details below. 
+Super 
+Listed by UltraTech as a type of cement. 
+Premium 
+Listed by UltraTech as a type of cement. 
+Super Plus 
+Listed by UltraTech as a type of cement. 
 UltraTech's page names these types without describing them. Use the Product Predictor or ask an expert to match one to your build. 
 Try UltraTech's Product Predictor 
 UltraTech Weather Plus 
@@ -216,20 +223,28 @@ Where to read more
 Full details are on UltraTech's Weather Plus page . 
 Birla Shakti 
 Birla Shakti is a range from UltraTech Cement, part of the Aditya Birla Group, described on its Birla Shakti page as used in the foundations of schools, homes, hospitals and tall structures. 
-Product  | Described for  | 
-Birla Super Plast  | Plaster material that replaces traditional plastering  | 
-Birla ConQUerete  | Cement for concrete work that gains strength early  | 
-Birla Shakti OPC 53  | High-strength cement for high-rise buildings, infrastructure and reinforced concrete at M25 and above  | 
-Birla Shakti OPC 43  | Cement for precast items, grouts and mortars, and residential, commercial and industrial buildings  | 
-Birla Shakti PPC  | Cement for residential and commercial buildings, mass concrete and masonry  | 
+Birla Super Plast 
+Plaster material that replaces traditional plastering 
+Birla ConQUerete 
+Cement for concrete work that gains strength early 
+Birla Shakti OPC 53 
+High-strength cement for high-rise buildings, infrastructure and reinforced concrete at M25 and above 
+Birla Shakti OPC 43 
+Cement for precast items, grouts and mortars, and residential, commercial and industrial buildings 
+Birla Shakti PPC 
+Cement for residential and commercial buildings, mass concrete and masonry 
 Ready Mix Concrete 
 UltraTech's Ready Mix Concrete page describes ready-to-use concrete, so builders do not have to mix it on site. It groups its range into these categories: 
-Category  | Products  | 
-Decorative  | Decor (landscaping), Durafacad (facades), Pervious (lets rainwater soak into the ground), MaxSheen (flooring)  | 
-Durability  | Duraplus, Corroprotect (corrosion protection)  | 
-Smart repair  | Rapid, Zip  | 
-Advanced structural  | Aquaseal (against seepage), Thermocon+, Freeflow+, Firesafe (slows fire spread)  | 
-Floor and slab  | Litecon, iFloors  | 
+Decorative 
+Decor (landscaping), Durafacad (facades), Pervious (lets rainwater soak into the ground), MaxSheen (flooring) 
+Durability 
+Duraplus, Corroprotect (corrosion protection) 
+Smart repair 
+Rapid, Zip 
+Advanced structural 
+Aquaseal (against seepage), Thermocon+, Freeflow+, Firesafe (slows fire spread) 
+Floor and slab 
+Litecon, iFloors 
 Claims such as QCI approval and the corrosion and seepage protection figures are UltraTech's own and are not independently verified here. 
 UltraTech Building Solutions 
 According to UltraTech's Building Solutions page , this is a home-building retail network with more than 4,400 locations across India. It offers: 
@@ -242,30 +257,48 @@ Programmes and conferences for home builders, plus home building tips.
 Its building products include Waterproofing Systems, Crack Filler, Style Epoxy Grout, the Tile & Marble Fitting System and Readiplast Pro. 
 Specialist Waterproofing Systems 
 UltraTech's waterproofing page lists 12 products. For slab and roof leaks, see our guide to the best waterproofing for concrete slab . 
-Product  | What it is, per UltraTech  | 
-WP+200  | Integral liquid mixed into cement that fills pores to block moisture; used in concrete, plaster and mortar  | 
-BituPro  | Water-based bitumen emulsion applied to foundations to stop rising moisture  | 
-Flex  | Two-part elastic coating for indoor wet areas  | 
-Hi-Flex  | Highly stretchable two-part coating for outdoor wet areas such as terraces, roofs and exterior walls  | 
-Top-Shield  | Elastic coating for roofs and terraces  | 
-Top-Shield EZY  | Hybrid polyurethane coating for roofs and terraces  | 
-Bathroom Waterproofing Membrane  | Preformed water-resistant sheet placed under bathroom tiles  | 
-Bathroom Waterproofing Kit  | Five-component system for bathrooms and other critical indoor wet areas  | 
-APP Membrane  | Preformed bituminous membrane for basement rafts, roofs and terraces, installed with a torch  | 
-HDPE Membrane  | Preformed membrane for foundations, basements and tunnels  | 
-SBS Membrane  | Preformed self-adhesive bituminous membrane, mainly for basement retaining walls  | 
-SBR  | Polymer solution against dampness; can also serve as a bonding agent and modifier  | 
+WP+200 
+Integral liquid mixed into cement that fills pores to block moisture; used in concrete, plaster and mortar 
+BituPro 
+Water-based bitumen emulsion applied to foundations to stop rising moisture 
+Flex 
+Two-part elastic coating for indoor wet areas 
+Hi-Flex 
+Highly stretchable two-part coating for outdoor wet areas such as terraces, roofs and exterior walls 
+Top-Shield 
+Elastic coating for roofs and terraces 
+Top-Shield EZY 
+Hybrid polyurethane coating for roofs and terraces 
+Bathroom Waterproofing Membrane 
+Preformed water-resistant sheet placed under bathroom tiles 
+Bathroom Waterproofing Kit 
+Five-component system for bathrooms and other critical indoor wet areas 
+APP Membrane 
+Preformed bituminous membrane for basement rafts, roofs and terraces, installed with a torch 
+HDPE Membrane 
+Preformed membrane for foundations, basements and tunnels 
+SBS Membrane 
+Preformed self-adhesive bituminous membrane, mainly for basement retaining walls 
+SBR 
+Polymer solution against dampness; can also serve as a bonding agent and modifier 
 Tile & Marble Fitting System (Tilefixo) 
 Tilefixo is UltraTech's range of tile and marble adhesives. UltraTech says it bonds strongly without a separate curing step. Its Tilefixo page lists: 
-Product  | Described for  | 
-Royal NT  | Adhesive for medium-format tiles and natural stone, indoor or outdoor, wet or dry  | 
-Royal NT White  | Same purpose, for medium-format white marble and natural stone  | 
-Royal NT Plus  | Large-format tiles and natural stone, indoor or outdoor, wet or dry  | 
-Sumo CT  | Heavy-duty adhesive for ceramic tiles on dry indoor floors and walls  | 
-Sumo CT Plus  | Ceramic tiles on floors and walls, and small-format natural stone on dry indoor floors  | 
-Aqua Marine VT  | Anti-damp adhesive for vitrified tiles and natural stone, indoors, wet or dry  | 
-Aqua Marine VT Plus  | Anti-damp adhesive for vitrified tiles and natural stone, outdoors, wet or dry  | 
-Ultima, Ultima Plus, Ultima White  | Flexible adhesives for external wall cladding and areas prone to vibration  | 
+Royal NT 
+Adhesive for medium-format tiles and natural stone, indoor or outdoor, wet or dry 
+Royal NT White 
+Same purpose, for medium-format white marble and natural stone 
+Royal NT Plus 
+Large-format tiles and natural stone, indoor or outdoor, wet or dry 
+Sumo CT 
+Heavy-duty adhesive for ceramic tiles on dry indoor floors and walls 
+Sumo CT Plus 
+Ceramic tiles on floors and walls, and small-format natural stone on dry indoor floors 
+Aqua Marine VT 
+Anti-damp adhesive for vitrified tiles and natural stone, indoors, wet or dry 
+Aqua Marine VT Plus 
+Anti-damp adhesive for vitrified tiles and natural stone, outdoors, wet or dry 
+Ultima, Ultima Plus, Ultima White 
+Flexible adhesives for external wall cladding and areas prone to vibration 
 Specialist Plaster System (Readiplast Pro) 
 UltraTech READIPLAST Pro is a ready-to-use plaster with added polymers, designed for long-term durability. Its product page lists three benefits: 
 No Curing, Full Strength 
@@ -274,7 +307,7 @@ Polymer enriched
 Contains polymers for added performance. 
 Crack resistant 
 Resists cracking. Safety note: structural design, concrete grade, cement type and mix are decisions for a qualified civil or structural engineer who has seen your site and drawings. This page is general information and does not replace that advice. 
-Product details are summarised from UltraTech's own pages, read 3 December 2026. Check the live pages for current ranges. 
+Product illustrations on this page are original drawings, not UltraTech's packaging. Product details are summarised from UltraTech's own pages, read 3 December 2026. Check the live pages for current ranges. 
 Frequently asked questions 
 What are the different grades of UltraTech Cement? 
 UltraTech Ordinary Portland Cement (OPC) is available in 33, 43, 53 and 53-S grades. The company also offers other cement types, including Portland Pozzolana Cement (PPC), Portland Slag Cement (PSC) and Portland Composite Cement (PCC). 
