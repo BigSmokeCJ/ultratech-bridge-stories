@@ -1,0 +1,107 @@
+/* Neev Guide: reusable article layout. Loaded after /style.css and /home.css on article pages.
+   Pages use <body class="home article"> so the shared header, mega menu, buttons, short-answer card,
+   CTA band and footer from home.css apply unchanged; everything below is article-only. */
+html{scroll-padding-top:96px}
+
+/* banner */
+body.article .abanner{background:var(--navy);color:var(--on-navy);padding:56px 0 148px}
+body.article .abgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+body.article .crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.875rem;color:var(--on-navy-soft);margin:0 0 26px}
+body.article .crumbs a{color:var(--link-on-navy)!important;text-decoration:underline;text-decoration-color:rgba(159,192,255,.4)}
+body.article .crumbs a:hover{color:#fff!important}
+body.article .crumbs{color:#fff}
+body.article .crumbs span{opacity:1;margin:0}
+body.article .abanner .eyebrow{margin-bottom:16px}
+body.article .abanner h1{color:#fff;font-size:clamp(2.1rem,4.4vw,3.5rem);font-weight:800;line-height:1.07;letter-spacing:-.035em;margin:0 0 26px;max-width:20ch}
+body.article .abanner .byline{font-size:var(--fs-small);line-height:1.6;color:var(--on-navy-soft);margin:0 0 4px;max-width:62ch}
+body.article .abanner .dates{font-size:var(--fs-small);line-height:1.6;color:var(--on-navy-soft);margin:0;max-width:62ch}
+body.article .abanner .dates a{color:var(--link-on-navy)}
+body.article .abanner .dates a:hover{color:#fff}
+body.article .bfig{margin:0}
+body.article .bfig .photo{aspect-ratio:6/5;display:grid;place-items:center;background:var(--navy-3)}
+body.article .bfig .photo img{width:100%;height:100%;object-fit:contain;padding:18px}
+body.article .bfig .photo.cover img{object-fit:cover;padding:0}
+body.article .bfig figcaption{font-size:var(--fs-small);color:var(--on-navy-soft);margin-top:14px;max-width:none}
+
+/* body: toc + article */
+body.article .artsec{padding:72px 0 var(--sec)}
+body.article .artgrid{display:grid;grid-template-columns:250px minmax(0,1fr);gap:72px;align-items:start}
+body.article .toc{position:sticky;top:96px;font-size:.95rem}
+body.article .toc summary{list-style:none;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--royal-dark);padding:0 0 12px;margin-bottom:6px;border-bottom:1px solid var(--line);cursor:default}
+body.article .toc summary::-webkit-details-marker{display:none}
+body.article .toc ol{list-style:none;margin:0;padding:0}
+body.article .toc li{margin:0}
+body.article .toc a{display:block;padding:9px 0 9px 14px;border-left:2px solid var(--line);color:var(--slate);text-decoration:none;line-height:1.35;transition:color .2s,border-color .2s}
+body.article .toc a:hover{color:var(--royal-dark);border-left-color:var(--royal)}
+body.article .toc a.on{color:var(--royal-dark);font-weight:600;border-left-color:var(--royal)}
+body.article .prose{max-width:760px;font-size:1.0625rem}
+body.article .prose>*:first-child{margin-top:0}
+body.article .prose h2{font-size:clamp(1.65rem,2.8vw,2.2rem);margin:2.2em 0 .5em;padding-top:.2em}
+body.article .prose>h2:first-child{margin-top:0}
+body.article .prose h3{font-size:1.3rem;margin:1.8em 0 .4em}
+body.article .prose p{max-width:none;margin:0 0 1.1em}
+body.article .prose ul,body.article .prose ol:not(.steps){padding-left:1.25em;margin:0 0 1.3em}
+body.article .prose li{margin-bottom:.45em}
+body.article .prose li::marker{color:var(--royal)}
+body.article .prose a{text-decoration-color:rgba(29,78,216,.4)}
+body.article .prose a:hover{text-decoration-color:var(--navy)}
+body.article .prose .fig{margin:1.6em 0}
+body.article .prose .fig img{border:1px solid var(--line);border-radius:var(--radius-lg)}
+body.article .prose .fig figcaption{font-size:var(--fs-small);color:var(--slate-soft);margin-top:10px}
+
+/* tables */
+body.article .tablewrap{overflow-x:auto;margin:1.6em 0 .6em;border:1px solid var(--line);border-radius:var(--radius-lg);background:#fff}
+body.article .tablewrap table{width:100%;min-width:520px;border-collapse:collapse;font-size:.95rem;margin:0}
+body.article .tablewrap thead th{background:var(--sky);color:var(--navy);text-align:left;font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:14px 18px;border:0}
+body.article .tablewrap td{padding:16px 18px;border:0;border-top:1px solid var(--line);vertical-align:top;line-height:1.45;color:var(--slate)}
+body.article .tablewrap tbody tr:first-child td{border-top:0}
+body.article .tablewrap td:first-child{font-weight:700;color:var(--navy)}
+body.article .prose p.note{font-size:.9rem;color:var(--slate-soft);font-style:italic;margin:.2em 0 1.6em}
+
+/* callouts */
+body.article .tip{background:var(--ice);border:0;border-left:4px solid var(--royal);border-radius:0 var(--radius) var(--radius) 0;padding:22px 26px;margin:1.8em 0}
+body.article .tip h3{margin:0 0 .4em;font-size:1.1rem}
+body.article .tip ul{margin:0;padding-left:1.2em}
+body.article .safety{background:#F4F6F9;border:1px solid #DDE3EC;border-left:4px solid #64748B;border-radius:0 var(--radius) var(--radius) 0;padding:18px 22px;margin:2em 0;font-size:.95rem;line-height:1.6;color:var(--slate)}
+body.article .safety strong:first-child{color:var(--navy)}
+body.article .safety p{margin:0}
+
+/* numbered steps as a timeline */
+body.article .steps{list-style:none;counter-reset:st;margin:1.6em 0 1.8em;padding:0}
+body.article .steps li{position:relative;counter-increment:st;padding:4px 0 28px 64px;margin:0;line-height:1.55}
+body.article .steps li:last-child{padding-bottom:4px}
+body.article .steps li::before{content:counter(st);position:absolute;left:0;top:0;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--royal);color:#fff;font-family:var(--font-head);font-weight:800;font-size:1.05rem}
+body.article .steps li::after{content:"";position:absolute;left:20px;top:48px;bottom:4px;width:2px;background:#B7CDF5}
+body.article .steps li:last-child::after{display:none}
+
+/* FAQ accordion inside the article */
+body.article .prose .acc{margin-top:1rem}
+body.article .prose .acc details>p{margin:0 0 22px;padding-right:56px}
+
+/* related guides */
+body.article .related .sec-head{margin-bottom:40px}
+body.article .rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+body.article .rgrid .xtile{min-width:0;min-height:260px}
+
+@media (max-width:1100px){
+body.article .artgrid{gap:48px;grid-template-columns:220px minmax(0,1fr)}
+body.article .abgrid{gap:40px}
+}
+@media (max-width:900px){
+body.article .abanner{padding:36px 0 110px}
+body.article .abgrid{grid-template-columns:1fr;gap:36px}
+body.article .abanner h1{max-width:none}
+body.article .artsec{padding:36px 0 var(--sec)}
+body.article .artgrid{grid-template-columns:minmax(0,1fr);gap:28px}
+body.article .toc{position:static;border:1px solid var(--line);border-radius:var(--radius);background:var(--ice);padding:0 18px}
+body.article .toc summary{display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0;margin:0;border:0;cursor:pointer}
+body.article .toc summary::after{content:"+";font-size:1.4rem;line-height:1}
+body.article .toc[open] summary::after{content:"\2212"}
+body.article .toc[open] ol{padding-bottom:12px}
+body.article .rgrid{grid-template-columns:1fr}
+body.article .rgrid .xtile{min-height:0}
+body.article .steps li{padding-left:58px}
+}
+@media (max-width:560px){
+body.article .tablewrap td,body.article .tablewrap thead th{padding:12px 14px}
+}
