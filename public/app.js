@@ -21,4 +21,16 @@
       a.addEventListener("click", function () { cb.checked = false; });
     });
   }
+  /* Keep external pages out of the embedded preview, including links added later. */
+  document.addEventListener("click", function (e) {
+    if (!(e.target instanceof Element)) { return; }
+    var link = e.target.closest("a[href]");
+    if (!link || link.hasAttribute("download") || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) { return; }
+    var destination;
+    try { destination = new URL(link.href, window.location.href); }
+    catch (_) { return; }
+    if ((destination.protocol !== "http:" && destination.protocol !== "https:") || destination.origin === window.location.origin || link.target.toLowerCase() === "_blank") { return; }
+    e.preventDefault();
+    window.open(destination.href, "_blank", "noopener,noreferrer");
+  });
 })();
