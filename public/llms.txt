@@ -8,12 +8,17 @@
 - UltraTech's technical-service page cites more than 1,200 civil engineers and a Mobile Concrete Testing Lab at no extra cost.
 - UltraTech's Ask The Expert and testing lab requests go through the toll-free number 1800 210 3311.
 - UltraTech says it reaches over 80% of India with more than 1.4 lakh channel partners.
+- UltraTech Building Solutions is a retail network with more than 4,400 locations across India.
 - Under BIS standards OPC 43 is at least 43 MPa, OPC 53 at least 53 MPa and PPC at least 33 MPa at 28 days.
 - IS 456 advises curing for 7 days for OPC and 10 days for blended cements such as PPC.
 
 ## Pages
 - [Which cement is best for house construction?](https://ultratech-bridge-stories.lovable.app/): Which cement is best for house construction? Plain-language help on OPC vs PPC, quality checks and a free expert consultation. Student concept site.
 - [Best cement for concrete? Book a free expert consultation first](https://ultratech-bridge-stories.lovable.app/best-cement-for-concrete): Best cement for concrete in your home? Book a free expert consultation with UltraTech before you order. Student concept site, not the official page.
+- [Home building guide: from planning to moving in](https://ultratech-bridge-stories.lovable.app/home-building-guide): A simple home building guide for first-time builders: the seven stages from planning to moving in, key terms and tools, based on UltraTech's own guides.
+- [UltraTech products for home builders](https://ultratech-bridge-stories.lovable.app/products): UltraTech products for home builders: cement types, Weather Plus, Birla Shakti, ready-mix, waterproofing, tile adhesives and plaster. Student concept.
+- [UltraTech Cement FAQs](https://ultratech-bridge-stories.lovable.app/faqs): UltraTech Cement FAQs: price of a 50 kg bag, best product for a house, grades and strength. Short answers under 50 words. Student concept site.
+- [Get in touch: request a free estimate](https://ultratech-bridge-stories.lovable.app/get-in-touch): Request a free estimate for your home build. Demo form on a student concept site: no data is saved. Call UltraTech on 1800 210 3311 for real help.
 - [Best waterproofing for concrete slab: methods, products and cost](https://ultratech-bridge-stories.lovable.app/best-waterproofing-for-concrete-slab): Best waterproofing for concrete slab: compare five methods, learn what drives cost and why no cement is waterproof by itself. Student concept guide.
 - [OPC vs PPC cement: which is better for house construction?](https://ultratech-bridge-stories.lovable.app/opc-vs-ppc-cement): OPC vs PPC cement: compare strength, curing and finish, then learn how to compare the best cement companies in India. Student concept guide.
 - [Cement best quality: how to check grade, bag and storage](https://ultratech-bridge-stories.lovable.app/cement-best-quality): Cement best quality starts with the BIS mark, a fresh batch date and correct storage. Learn grades, bag checks and the best cement for plaster.
