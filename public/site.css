@@ -78,7 +78,7 @@ nav.main{display:flex;align-items:center;gap:6px}
 
 /* hero */
 .hero{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:40px;min-height:800px;padding:150px clamp(20px,5vw,64px) 40px;border-radius:var(--r-lg);color:var(--on-navy);--focus:#fff}
-.hero-bg{position:absolute;inset:0;border-radius:inherit;overflow:hidden;background:var(--img,none) center/cover no-repeat,var(--ph);--img:url(/img/photos/hero-pour.jpg)}
+.hero-bg{position:absolute;inset:0;border-radius:inherit;overflow:hidden;background:var(--ph)}
 .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,27,58,.9) 0%,rgba(11,27,58,.62) 55%,rgba(11,27,58,.4) 100%),linear-gradient(0deg,rgba(11,27,58,.75) 0%,rgba(11,27,58,0) 45%)}
 .hero>*:not(.hero-bg){position:relative}
 .hero-in{max-width:780px}
@@ -118,6 +118,9 @@ nav.main{display:flex;align-items:center;gap:6px}
 .short summary:hover::before{background:var(--accent-dark)}
 .short details p{margin-top:8px;max-width:70ch;font-size:1.0625rem}
 
+/* content photos are real images; the navy gradient on the container shows until the file exists */
+.hero-bg img,.ab-bg img,.photo img,.xph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
 /* sections */
 .sec{padding:var(--sec) 0}
 .sec.grey{background:var(--grey)}
@@ -127,8 +130,7 @@ nav.main{display:flex;align-items:center;gap:6px}
 /* three checks: photo + numbered rows */
 .checks{padding-top:88px}
 .checksplit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
-.photo{position:relative;border-radius:var(--r-lg);overflow:hidden;background:var(--img,none) center/cover no-repeat,var(--ph);min-height:520px}
-.photo.checks-photo{--img:url(/img/photos/checks-engineer.jpg)}
+.photo{position:relative;border-radius:var(--r-lg);overflow:hidden;background:var(--ph);min-height:520px}
 .crows{display:grid;gap:16px;counter-reset:c}
 .crow{counter-increment:c;display:grid;grid-template-columns:72px 1fr;gap:18px;align-items:start;background:var(--grey);border-radius:var(--r-card);padding:26px 28px;transition:transform .25s,box-shadow .25s}
 .crow:first-child{background:#fff;outline:1px solid var(--accent);outline-offset:-1px}
@@ -167,12 +169,8 @@ nav.main{display:flex;align-items:center;gap:6px}
 .xcard{display:flex;flex-direction:column;background:#fff;border-radius:var(--r-card);box-shadow:var(--shadow);overflow:hidden;text-decoration:none;color:var(--text);transition:transform .25s,box-shadow .25s}
 .xcard:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(11,27,58,.14);color:var(--text)}
 .xph{position:relative;overflow:hidden;height:250px;display:grid;align-items:center;background:var(--ph)}
-.xph::before{content:"";position:absolute;inset:0;background:var(--img,none) center/cover no-repeat;transition:transform .7s ease}
-.xcard:hover .xph::before{transform:scale(1.07)}
-.xcard:nth-child(1) .xph{--img:url(/img/photos/guide-waterproofing.jpg)}
-.xcard:nth-child(2) .xph{--img:url(/img/photos/guide-opc-ppc.jpg)}
-.xcard:nth-child(3) .xph{--img:url(/img/photos/guide-quality.jpg)}
-.xcard:nth-child(4) .xph{--img:url(/img/photos/guide-concrete.jpg)}
+.xph img{transition:transform .7s ease}
+.xcard:hover .xph img{transform:scale(1.07)}
 .xph h3{position:relative;font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:clamp(1.6rem,2.4vw,2rem);line-height:1.05;text-align:center;color:#fff;padding:22px 20px;background:rgba(29,78,216,.78);transition:background-color .3s}
 .xcard:hover .xph h3{background:rgba(29,78,216,.94)}
 .xbody{display:flex;flex-direction:column;gap:18px;padding:26px 28px 28px;flex:1}
@@ -216,17 +214,8 @@ footer p{max-width:34ch}
 .pg .herowrap{margin:0;padding:16px 16px 0;background:linear-gradient(#fff calc(100% - 40px),var(--grey) 0)}
 .pgbody{background:var(--grey);padding-bottom:72px}
 .abanner{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:380px;padding:116px clamp(20px,5vw,64px) 28px;border-radius:var(--r-lg);color:var(--on-navy);--focus:#fff}
-.ab-bg{position:absolute;inset:0;border-radius:inherit;overflow:hidden;background:var(--img,none) center/cover no-repeat,var(--ph)}
+.ab-bg{position:absolute;inset:0;border-radius:inherit;overflow:hidden;background:var(--ph)}
 .ab-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,27,58,.92) 0%,rgba(11,27,58,.72) 60%,rgba(11,27,58,.55) 100%)}
-.b-waterproofing .ab-bg{--img:url(/img/photos/banner-waterproofing.jpg)}
-.b-opc-ppc .ab-bg{--img:url(/img/photos/banner-opc-ppc.jpg)}
-.b-quality .ab-bg{--img:url(/img/photos/banner-quality.jpg)}
-.b-concrete .ab-bg{--img:url(/img/photos/banner-concrete.jpg)}
-.b-guide .ab-bg{--img:url(/img/photos/banner-guide.jpg)}
-.b-products .ab-bg{--img:url(/img/photos/banner-products.jpg)}
-.b-faqs .ab-bg{--img:url(/img/photos/banner-faqs.jpg)}
-.b-contact .ab-bg{--img:url(/img/photos/banner-contact.jpg)}
-.b-about .ab-bg{--img:url(/img/photos/banner-about.jpg)}
 .ab-in{position:relative;max-width:1040px}
 .abanner .ac{color:var(--accent-light)}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;font-size:.92rem;color:var(--on-navy)}
