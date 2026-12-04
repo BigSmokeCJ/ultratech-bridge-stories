@@ -1,0 +1,3 @@
+- [ ] Apply the UltraTech navy, yellow, white, and light-grey visual theme across all existing pages.
+- [ ] Replace the displayed brand logo and favicon with the supplied UltraTech logo while preserving the student-project disclosures.
+- [ ] Verify all ten pages, responsive layouts, navigation, external links, FAQs, and the demo contact form.
